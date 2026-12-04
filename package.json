@@ -1,0 +1,24 @@
+{
+  "name": "lumina-dental-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Modern animated website template for dental clinics with appointment booking, Google Maps, WhatsApp integration, and SEO.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.0",
+    "lucide-react": "^1.87.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.1"
+  }
+}
