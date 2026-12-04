@@ -114,7 +114,7 @@ export default function Navbar({ onOpenBooking }) {
         {/* Right Actions */}
         <div className="flex items-center gap-2 sm:gap-3">
           {/* WCAG 2.2.2 Pause / Play ambient background motion control */}
-          <button
+          {/* <button
             type="button"
             onClick={toggleMotion}
             aria-label={isMotionPaused ? 'Play background animation' : 'Pause background animation'}
@@ -123,7 +123,7 @@ export default function Navbar({ onOpenBooking }) {
           >
             {isMotionPaused ? <Play className="h-3.5 w-3.5" aria-hidden="true" /> : <Pause className="h-3.5 w-3.5" aria-hidden="true" />}
             <span className="hidden xl:inline">{isMotionPaused ? 'Play Motion' : 'Pause Motion'}</span>
-          </button>
+          </button> */}
 
           <a
             href={CLINIC_INFO.phoneHref}

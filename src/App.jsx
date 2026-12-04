@@ -43,7 +43,7 @@ export default function App() {
           <Navbar onOpenBooking={() => handleOpenBooking()} />
 
           <main id="main-content">
-            <HeroSection onOpenBooking={() => handleOpenBooking()} />
+            <HeroSection onOpenBooking={handleOpenBooking} />
             <AboutSection />
             <TreatmentsSection
               onBookTreatment={(treatment) => handleOpenBooking({ treatment })}
