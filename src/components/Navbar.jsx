@@ -60,7 +60,7 @@ export default function Navbar({ onOpenBooking }) {
     <header
       className={`sticky top-0 z-40 transition-all duration-300 ${
         isScrolled
-          ? 'border-b border-teal-900/10 bg-white/80 shadow-sm backdrop-blur-xl'
+          ? 'border-b border-indigo-900/10 bg-white/80 shadow-sm backdrop-blur-xl'
           : 'bg-white/40 backdrop-blur-md'
       }`}
     >
@@ -68,9 +68,9 @@ export default function Navbar({ onOpenBooking }) {
         {/* Brand Logo */}
         <a
           href="#home"
-          className="group flex items-center gap-2.5 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-600"
+          className="group flex items-center gap-2.5 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-600"
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-teal-600 via-cyan-600 to-emerald-500 shadow-md shadow-teal-600/20 transition-transform duration-300 group-hover:scale-105">
+          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-700 via-violet-600 to-sky-500 shadow-md shadow-indigo-600/20 transition-transform duration-500 group-hover:scale-105">
             <svg viewBox="0 0 32 32" className="h-6 w-6 text-white" fill="currentColor" aria-hidden="true">
               <path d="M11.3 6.5C8 6.5 5.8 9.2 5.8 12.7c0 3.5 2 6.6 3.1 10.5.6 2 2 2.8 3.1 2.5 1.1-.3 1.9-2.4 2.7-4.9.6-1.9 1.3-2.6 2.3-2.6s1.7.7 2.3 2.6c.8 2.5 1.6 4.6 2.7 4.9 1.1.3 2.5-.5 3.1-2.5 1.1-3.9 3.1-7 3.1-10.5 0-3.5-2.2-6.2-5.5-6.2-2.1 0-3.7 1.1-5.7 1.1s-3.6-1.1-5.7-1.1Z" />
             </svg>
@@ -79,7 +79,7 @@ export default function Navbar({ onOpenBooking }) {
             <span className="block font-[family-name:var(--font-display)] text-lg font-bold leading-tight text-slate-900">
               {CLINIC_INFO.shortName}
             </span>
-            <span className="block text-[11px] font-semibold tracking-wider text-teal-700 uppercase">
+            <span className="block text-[11px] font-semibold tracking-wider text-indigo-700 uppercase">
               Dental Studio
             </span>
           </div>
@@ -94,15 +94,15 @@ export default function Navbar({ onOpenBooking }) {
                 key={item.id}
                 href={`#${item.id}`}
                 onClick={() => setActiveSection(item.id)}
-                className={`relative rounded-full px-3.5 py-2 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600 ${
-                  isActive ? 'text-teal-900' : 'text-slate-600 hover:text-teal-800'
+                className={`relative rounded-full px-3.5 py-2 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 ${
+                  isActive ? 'text-indigo-950' : 'text-slate-600 hover:text-indigo-800'
                 }`}
               >
                 {isActive && (
                   <motion.span
                     layoutId="nav-active-pill"
-                    transition={{ type: 'spring', stiffness: 360, damping: 30 }}
-                    className="absolute inset-0 -z-10 rounded-full bg-teal-100/80"
+                    transition={{ type: 'spring', stiffness: 220, damping: 28 }}
+                    className="absolute inset-0 -z-10 rounded-full bg-indigo-100/85"
                   />
                 )}
                 {item.label}
@@ -119,7 +119,7 @@ export default function Navbar({ onOpenBooking }) {
             onClick={toggleMotion}
             aria-label={isMotionPaused ? 'Play background animation' : 'Pause background animation'}
             title={isMotionPaused ? 'Play background animation' : 'Pause background animation'}
-            className="inline-flex h-9 items-center gap-1.5 rounded-full border border-slate-200/90 bg-white/80 px-3 text-xs font-semibold text-slate-700 transition hover:border-teal-300 hover:text-teal-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600"
+            className="inline-flex h-9 items-center gap-1.5 rounded-full border border-slate-200/90 bg-white/80 px-3 text-xs font-semibold text-slate-700 transition hover:border-indigo-300 hover:text-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
           >
             {isMotionPaused ? <Play className="h-3.5 w-3.5" aria-hidden="true" /> : <Pause className="h-3.5 w-3.5" aria-hidden="true" />}
             <span className="hidden xl:inline">{isMotionPaused ? 'Play Motion' : 'Pause Motion'}</span>
@@ -127,7 +127,7 @@ export default function Navbar({ onOpenBooking }) {
 
           <a
             href={CLINIC_INFO.phoneHref}
-            className="hidden items-center gap-1.5 rounded-full border border-teal-200 bg-teal-50/80 px-3.5 py-2 text-xs font-semibold text-teal-800 transition hover:bg-teal-100 md:inline-flex"
+            className="hidden items-center gap-1.5 rounded-full border border-indigo-200 bg-indigo-50/80 px-3.5 py-2 text-xs font-semibold text-indigo-800 transition hover:bg-indigo-100 md:inline-flex"
           >
             <Phone className="h-3.5 w-3.5" aria-hidden="true" />
             <span>{CLINIC_INFO.phoneDisplay}</span>
@@ -136,7 +136,7 @@ export default function Navbar({ onOpenBooking }) {
           <button
             type="button"
             onClick={() => onOpenBooking()}
-            className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-teal-700 via-teal-600 to-cyan-600 px-4 py-2 text-sm font-semibold text-white shadow-md shadow-teal-700/20 transition hover:brightness-110 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600"
+            className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-indigo-700 via-violet-600 to-sky-600 px-4 py-2 text-sm font-semibold text-white shadow-md shadow-indigo-700/20 transition duration-300 hover:brightness-110 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
           >
             <CalendarCheck className="h-4 w-4" aria-hidden="true" />
             <span className="hidden sm:inline">Book Appointment</span>
@@ -177,7 +177,7 @@ export default function Navbar({ onOpenBooking }) {
                   }}
                   className={`rounded-xl px-4 py-2.5 text-sm font-semibold transition ${
                     activeSection === item.id
-                      ? 'bg-teal-50 text-teal-800'
+                      ? 'bg-indigo-50 text-indigo-800'
                       : 'text-slate-700 hover:bg-slate-50'
                   }`}
                 >
@@ -187,7 +187,7 @@ export default function Navbar({ onOpenBooking }) {
               <div className="mt-3 flex flex-col gap-2 border-t border-slate-100 pt-3">
                 <a
                   href={CLINIC_INFO.phoneHref}
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-teal-200 bg-teal-50 px-4 py-2.5 text-sm font-semibold text-teal-800"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-2.5 text-sm font-semibold text-indigo-800"
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   Call {CLINIC_INFO.phoneDisplay}

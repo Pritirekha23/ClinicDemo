@@ -16,7 +16,7 @@ export default function AboutSection() {
             <div className="relative">
               <div
                 aria-hidden="true"
-                className="absolute -inset-4 -z-10 rounded-[2.5rem] bg-gradient-to-br from-emerald-200/50 via-teal-100/40 to-amber-100/50 blur-2xl"
+                className="absolute -inset-4 -z-10 rounded-[2.5rem] bg-gradient-to-br from-violet-200/55 via-sky-100/45 to-rose-200/50 blur-2xl"
               />
               <div className="overflow-hidden rounded-[2rem] border border-white/85 bg-white/75 p-2 shadow-xl backdrop-blur-md">
                 <img
@@ -45,7 +45,7 @@ export default function AboutSection() {
             <div className="mt-8 space-y-4">
               {CLINIC_PILLARS.map((pillar, index) => (
                 <RevealBlock key={pillar.title} delay={0.1 * (index + 1)}>
-                  <div className="group flex gap-4 rounded-2xl border border-white/80 bg-white/75 p-4 shadow-xs backdrop-blur-md transition duration-300 hover:border-teal-200 hover:bg-white/95 hover:shadow-md">
+                  <div className="group flex gap-4 rounded-2xl border border-white/80 bg-white/75 p-4 shadow-xs backdrop-blur-md transition duration-500 hover:border-indigo-200 hover:bg-white/95 hover:shadow-md">
                     <span
                       className={`mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br ${pillar.accent} text-white shadow-sm`}
                     >

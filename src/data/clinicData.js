@@ -44,19 +44,19 @@ export const CLINIC_PILLARS = [
     title: 'Pain-Free Digital Dentistry',
     description:
       '3D intraoral scanning, computer-guided anesthesia, and ultra-quiet lasers replace messy impressions and anxiety.',
-    accent: 'from-teal-500 to-cyan-500',
+    accent: 'from-indigo-600 to-violet-600',
   },
   {
     title: '7-Step Autoclave Sterilization',
     description:
       'Every instrument passes ultrasonic cleaning, medical-grade pouching, and Class-B vacuum sterilization before every visit.',
-    accent: 'from-emerald-500 to-teal-500',
+    accent: 'from-violet-600 to-rose-500',
   },
   {
     title: 'Transparent Care & Pricing',
     description:
       'Digital X-rays reviewed chairside with you, written treatment options, and zero surprise billing.',
-    accent: 'from-sky-500 to-indigo-500',
+    accent: 'from-sky-500 to-indigo-600',
   },
 ];
 

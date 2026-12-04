@@ -171,14 +171,14 @@ export default function AppointmentForm({
         {/* Treatment Select */}
         <div>
           <label htmlFor={`treatment-${compact ? 'modal' : 'page'}`} className="mb-1.5 flex items-center gap-1.5 text-xs font-bold tracking-wide text-slate-700 uppercase">
-            <Sparkles className="h-3.5 w-3.5 text-teal-600" aria-hidden="true" />
+            <Sparkles className="h-3.5 w-3.5 text-violet-600" aria-hidden="true" />
             Treatment / Service
           </label>
           <select
             id={`treatment-${compact ? 'modal' : 'page'}`}
             value={formData.treatment}
             onChange={(e) => setFormData({ ...formData, treatment: e.target.value })}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none"
           >
             {TREATMENTS.map((t) => (
               <option key={t.id} value={t.title}>
@@ -193,14 +193,14 @@ export default function AppointmentForm({
         {/* Doctor Select */}
         <div>
           <label htmlFor={`doctor-${compact ? 'modal' : 'page'}`} className="mb-1.5 flex items-center gap-1.5 text-xs font-bold tracking-wide text-slate-700 uppercase">
-            <Stethoscope className="h-3.5 w-3.5 text-teal-600" aria-hidden="true" />
+            <Stethoscope className="h-3.5 w-3.5 text-violet-600" aria-hidden="true" />
             Preferred Dentist
           </label>
           <select
             id={`doctor-${compact ? 'modal' : 'page'}`}
             value={formData.doctor}
             onChange={(e) => setFormData({ ...formData, doctor: e.target.value })}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none"
           >
             <option value="First Available Specialist">First Available Specialist</option>
             {DOCTORS.map((doc) => (
@@ -216,7 +216,7 @@ export default function AppointmentForm({
       <div className="grid gap-4 sm:grid-cols-12">
         <div className="sm:col-span-5">
           <label htmlFor={`date-${compact ? 'modal' : 'page'}`} className="mb-1.5 flex items-center gap-1.5 text-xs font-bold tracking-wide text-slate-700 uppercase">
-            <Calendar className="h-3.5 w-3.5 text-teal-600" aria-hidden="true" />
+            <Calendar className="h-3.5 w-3.5 text-violet-600" aria-hidden="true" />
             Preferred Date
           </label>
           <input
@@ -225,14 +225,14 @@ export default function AppointmentForm({
             min={todayIso}
             value={formData.date}
             onChange={(e) => setFormData({ ...formData, date: e.target.value })}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-900 shadow-xs transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none"
           />
           {errors.date && <p className="mt-1 text-xs font-medium text-rose-600">{errors.date}</p>}
         </div>
 
         <div className="sm:col-span-7">
           <span className="mb-1.5 flex items-center gap-1.5 text-xs font-bold tracking-wide text-slate-700 uppercase">
-            <Clock className="h-3.5 w-3.5 text-teal-600" aria-hidden="true" />
+            <Clock className="h-3.5 w-3.5 text-violet-600" aria-hidden="true" />
             Preferred Time Slot
           </span>
           <div className="flex flex-wrap gap-2" role="group" aria-label="Preferred time slots">
@@ -245,8 +245,8 @@ export default function AppointmentForm({
                   onClick={() => setFormData({ ...formData, timeSlot: slot })}
                   className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition ${
                     selected
-                      ? 'bg-teal-700 text-white shadow-sm'
-                      : 'border border-slate-200 bg-white text-slate-700 hover:border-teal-300 hover:bg-teal-50/70'
+                      ? 'bg-indigo-700 text-white shadow-sm'
+                      : 'border border-slate-200 bg-white text-slate-700 hover:border-indigo-300 hover:bg-indigo-50/70'
                   }`}
                 >
                   {slot}
@@ -261,7 +261,7 @@ export default function AppointmentForm({
       <div className="grid gap-4 sm:grid-cols-3">
         <div>
           <label htmlFor={`name-${compact ? 'modal' : 'page'}`} className="mb-1.5 flex items-center gap-1.5 text-xs font-bold tracking-wide text-slate-700 uppercase">
-            <User className="h-3.5 w-3.5 text-teal-600" aria-hidden="true" />
+            <User className="h-3.5 w-3.5 text-violet-600" aria-hidden="true" />
             Full Name *
           </label>
           <input
@@ -271,7 +271,7 @@ export default function AppointmentForm({
             placeholder="Alex Johnson"
             value={formData.patientName}
             onChange={(e) => setFormData({ ...formData, patientName: e.target.value })}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition placeholder:text-slate-400 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none"
           />
           {errors.patientName && (
             <p className="mt-1 text-xs font-medium text-rose-600">{errors.patientName}</p>
@@ -290,7 +290,7 @@ export default function AppointmentForm({
             placeholder="+1 (555) 019-2834"
             value={formData.phone}
             onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition placeholder:text-slate-400 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none"
           />
           {errors.phone && (
             <p className="mt-1 text-xs font-medium text-rose-600">{errors.phone}</p>
@@ -309,7 +309,7 @@ export default function AppointmentForm({
             placeholder="alex@example.com"
             value={formData.email}
             onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition placeholder:text-slate-400 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none"
           />
           {errors.email && (
             <p className="mt-1 text-xs font-medium text-rose-600">{errors.email}</p>
@@ -327,14 +327,14 @@ export default function AppointmentForm({
           placeholder="Tell us if you have tooth sensitivity, dental anxiety, or insurance questions..."
           value={formData.notes}
           onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+          className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-xs transition placeholder:text-slate-400 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none"
         />
       </div>
 
       <div className="flex flex-col gap-3 pt-1 sm:flex-row sm:items-center">
         <button
           type="submit"
-          className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-teal-700 via-teal-600 to-cyan-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-teal-700/25 transition hover:brightness-110 active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600"
+          className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-indigo-700 via-violet-600 to-sky-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-indigo-700/25 transition duration-300 hover:brightness-110 active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
         >
           Confirm Appointment Request
         </button>

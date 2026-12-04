@@ -36,12 +36,12 @@ export default function FloatingWhatsApp() {
             initial={{ opacity: 0, y: 18, scale: 0.94 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.96 }}
-            transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-            className="w-[min(90vw,21rem)] overflow-hidden rounded-3xl border border-emerald-200/80 bg-white/95 shadow-2xl backdrop-blur-xl"
+            transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+            className="w-[min(90vw,21rem)] overflow-hidden rounded-3xl border border-indigo-200/80 bg-white/95 shadow-2xl backdrop-blur-xl"
             role="region"
             aria-label="WhatsApp Clinic Enquiry"
           >
-            <div className="flex items-center justify-between bg-gradient-to-r from-teal-700 to-emerald-600 px-4 py-3.5 text-white">
+            <div className="flex items-center justify-between bg-gradient-to-r from-indigo-700 via-violet-600 to-emerald-600 px-4 py-3.5 text-white">
               <div className="flex items-center gap-2.5">
                 <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/20">
                   <MessageCircle className="h-5 w-5" aria-hidden="true" />
@@ -114,7 +114,7 @@ export default function FloatingWhatsApp() {
         {!isMotionPaused && !isOpen && (
           <span
             aria-hidden="true"
-            className="absolute inset-0 -z-10 animate-ping rounded-full bg-[#25D366]/45"
+            className="absolute inset-0 -z-10 animate-ping rounded-full bg-[#25D366]/35 [animation-duration:2.8s]"
           />
         )}
         <MessageCircle className="h-5 w-5" aria-hidden="true" />

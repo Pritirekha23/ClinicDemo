@@ -56,14 +56,14 @@ export default function TreatmentsSection({ onBookTreatment }) {
                   className={`relative rounded-full px-4 py-2 text-sm font-semibold transition ${
                     active
                       ? 'text-white'
-                      : 'border border-white/80 bg-white/75 text-slate-700 backdrop-blur-md hover:border-teal-200 hover:text-teal-800'
+                      : 'border border-white/80 bg-white/75 text-slate-700 backdrop-blur-md hover:border-indigo-200 hover:text-indigo-800'
                   }`}
                 >
                   {active && (
                     <motion.span
                       layoutId="treatment-filter-pill"
-                      transition={{ type: 'spring', stiffness: 360, damping: 28 }}
-                      className="absolute inset-0 -z-10 rounded-full bg-gradient-to-r from-teal-700 to-cyan-600 shadow-md"
+                      transition={{ type: 'spring', stiffness: 220, damping: 28 }}
+                      className="absolute inset-0 -z-10 rounded-full bg-gradient-to-r from-indigo-700 via-violet-600 to-sky-600 shadow-md"
                     />
                   )}
                   {category}
@@ -85,8 +85,8 @@ export default function TreatmentsSection({ onBookTreatment }) {
                   initial={{ opacity: 0, y: 20, scale: 0.97 }}
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.95 }}
-                  transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-                  className="group flex flex-col justify-between rounded-3xl border border-white/90 bg-white/80 p-6 shadow-sm backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-200 hover:shadow-xl hover:shadow-teal-900/5"
+                  transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+                  className="group flex flex-col justify-between rounded-3xl border border-white/90 bg-white/80 p-6 shadow-sm backdrop-blur-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-indigo-200 hover:shadow-xl hover:shadow-indigo-900/5"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
@@ -97,7 +97,7 @@ export default function TreatmentsSection({ onBookTreatment }) {
                         {item.badge}
                       </span>
                       <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500">
-                        <Clock className="h-3.5 w-3.5 text-teal-600" aria-hidden="true" />
+                        <Clock className="h-3.5 w-3.5 text-violet-600" aria-hidden="true" />
                         {item.duration}
                       </span>
                     </div>
@@ -112,7 +112,7 @@ export default function TreatmentsSection({ onBookTreatment }) {
                     <ul className="mt-4 space-y-2 border-t border-slate-100 pt-4">
                       {item.highlights.map((point) => (
                         <li key={point} className="flex items-center gap-2 text-xs font-medium text-slate-700">
-                          <Check className="h-4 w-4 shrink-0 text-teal-600" aria-hidden="true" />
+                          <Check className="h-4 w-4 shrink-0 text-indigo-600" aria-hidden="true" />
                           <span>{point}</span>
                         </li>
                       ))}
@@ -130,7 +130,7 @@ export default function TreatmentsSection({ onBookTreatment }) {
                     <button
                       type="button"
                       onClick={() => onBookTreatment(item.title)}
-                      className="inline-flex items-center gap-1.5 rounded-full bg-slate-900 px-4 py-2 text-xs font-bold text-white transition group-hover:bg-teal-700"
+                      className="inline-flex items-center gap-1.5 rounded-full bg-slate-900 px-4 py-2 text-xs font-bold text-white transition duration-300 group-hover:bg-indigo-700"
                     >
                       <span>Book Treatment</span>
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />

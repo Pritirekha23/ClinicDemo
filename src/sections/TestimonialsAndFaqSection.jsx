@@ -26,7 +26,7 @@ export default function TestimonialsAndFaqSection() {
                         <Star key={starIdx} className="h-4 w-4 fill-current" aria-hidden="true" />
                       ))}
                     </div>
-                    <Quote className="h-5 w-5 text-teal-300" aria-hidden="true" />
+                    <Quote className="h-5 w-5 text-violet-300" aria-hidden="true" />
                   </div>
                   <blockquote className="mt-4 text-sm leading-relaxed text-slate-700">
                     &ldquo;{review.quote}&rdquo;
@@ -35,7 +35,7 @@ export default function TestimonialsAndFaqSection() {
 
                 <figcaption className="mt-5 border-t border-slate-100 pt-4">
                   <p className="text-sm font-bold text-slate-900">{review.name}</p>
-                  <p className="text-xs font-semibold text-teal-700">{review.treatment}</p>
+                  <p className="text-xs font-semibold text-indigo-700">{review.treatment}</p>
                 </figcaption>
               </figure>
             </RevealBlock>
@@ -53,12 +53,12 @@ export default function TestimonialsAndFaqSection() {
                 <details
                   key={faq.question}
                   name="dental-faq"
-                  className="group rounded-2xl border border-white/90 bg-white/80 px-5 py-4 shadow-xs backdrop-blur-xl transition hover:border-teal-200"
+                  className="group rounded-2xl border border-white/90 bg-white/80 px-5 py-4 shadow-xs backdrop-blur-xl transition hover:border-indigo-200"
                 >
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-bold text-slate-900 sm:text-base">
                     <span>{faq.question}</span>
                     <ChevronDown
-                      className="h-5 w-5 shrink-0 text-teal-700 transition-transform duration-300 group-open:rotate-180"
+                      className="h-5 w-5 shrink-0 text-indigo-700 transition-transform duration-500 group-open:rotate-180"
                       aria-hidden="true"
                     />
                   </summary>

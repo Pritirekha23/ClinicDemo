@@ -35,8 +35,8 @@ export default function HeroSection({ onOpenBooking }) {
         {/* Left Column: Choreographed Editorial Copy */}
         <div className="lg:col-span-6">
           <RevealBlock>
-            <div className="inline-flex items-center gap-2 rounded-full border border-teal-200/90 bg-white/80 px-4 py-1.5 text-xs font-semibold text-teal-900 shadow-xs backdrop-blur-md">
-              <Sparkles className="h-3.5 w-3.5 text-amber-500" aria-hidden="true" />
+            <div className="inline-flex items-center gap-2 rounded-full border border-indigo-200/90 bg-white/80 px-4 py-1.5 text-xs font-semibold text-indigo-950 shadow-xs backdrop-blur-md">
+              <Sparkles className="h-3.5 w-3.5 text-rose-500" aria-hidden="true" />
               <span>{CLINIC_INFO.heroBadge}</span>
             </div>
           </RevealBlock>
@@ -67,7 +67,7 @@ export default function HeroSection({ onOpenBooking }) {
               <button
                 type="button"
                 onClick={() => onOpenBooking()}
-                className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-teal-700 via-teal-600 to-cyan-600 px-7 py-4 text-sm font-bold text-white shadow-xl shadow-teal-700/25 transition hover:brightness-110 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600"
+                className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-indigo-700 via-violet-600 to-sky-600 px-7 py-4 text-sm font-bold text-white shadow-xl shadow-indigo-700/25 transition duration-300 hover:brightness-110 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
               >
                 <CalendarCheck className="h-4 w-4" aria-hidden="true" />
                 <span>Book Appointment</span>
@@ -105,7 +105,7 @@ export default function HeroSection({ onOpenBooking }) {
               </div>
 
               <div className="flex items-center gap-2">
-                <ShieldCheck className="h-5 w-5 text-teal-600" aria-hidden="true" />
+                <ShieldCheck className="h-5 w-5 text-indigo-600" aria-hidden="true" />
                 <span className="font-medium text-slate-700">3D Digital X-Rays &amp; Pain-Free Care</span>
               </div>
             </div>
@@ -116,18 +116,18 @@ export default function HeroSection({ onOpenBooking }) {
         <div className="relative lg:col-span-6">
           <motion.div
             style={isMotionPaused ? undefined : { y: imageParallaxY }}
-            initial={isMotionPaused ? false : { opacity: 0, scale: 0.94, y: 20 }}
+            initial={isMotionPaused ? false : { opacity: 0, scale: 0.94, y: 24 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 1.25, ease: [0.22, 1, 0.36, 1] }}
             className="relative"
           >
             {/* Blended Aura Ring Behind Image */}
             <div
               aria-hidden="true"
-              className="absolute -inset-4 -z-10 rounded-[2.5rem] bg-gradient-to-tr from-teal-300/45 via-sky-200/40 to-amber-200/45 blur-2xl"
+              className="absolute -inset-4 -z-10 rounded-[2.5rem] bg-gradient-to-tr from-indigo-300/45 via-violet-200/45 to-rose-200/45 blur-2xl"
             />
 
-            <div className="overflow-hidden rounded-[2rem] border border-white/80 bg-white/70 p-2 shadow-2xl shadow-teal-950/10 backdrop-blur-md">
+            <div className="overflow-hidden rounded-[2rem] border border-white/80 bg-white/70 p-2 shadow-2xl shadow-indigo-950/10 backdrop-blur-md">
               <img
                 src="/images/hero-clinic.jpg"
                 alt="Sunlit modern reception and patient lounge at Lumina Dental Studio"
@@ -145,7 +145,7 @@ export default function HeroSection({ onOpenBooking }) {
             >
               <div className="flex items-center justify-between gap-4">
                 <div>
-                  <p className="text-xs font-bold tracking-wider text-teal-700 uppercase">
+                  <p className="text-xs font-bold tracking-wider text-indigo-700 uppercase">
                     Same-Week Slots
                   </p>
                   <p className="mt-0.5 text-sm font-bold text-slate-900">
@@ -157,7 +157,7 @@ export default function HeroSection({ onOpenBooking }) {
                 </div>
                 <a
                   href="#book-appointment"
-                  className="shrink-0 rounded-xl bg-teal-600 px-3 py-2 text-xs font-bold text-white transition hover:bg-teal-700"
+                  className="shrink-0 rounded-xl bg-indigo-700 px-3 py-2 text-xs font-bold text-white transition hover:bg-indigo-800"
                 >
                   Slots →
                 </a>

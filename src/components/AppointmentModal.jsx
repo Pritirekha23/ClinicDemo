@@ -69,18 +69,18 @@ export default function AppointmentModal({
         if (dialogRef.current) dialogRef.current.returnValue = '';
         onClose();
       }}
-      className="m-auto w-[min(94vw,46rem)] rounded-3xl border border-white/80 bg-[#f9fcfc] p-0 text-slate-900 shadow-2xl"
+      className="m-auto w-[min(94vw,46rem)] rounded-3xl border border-white/80 bg-[#f9f8fd] p-0 text-slate-900 shadow-2xl"
     >
       <div className="relative overflow-hidden rounded-3xl p-5 sm:p-8">
         {/* Soft decorative top tint */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-24 -right-24 h-56 w-56 rounded-full bg-gradient-to-br from-teal-200/70 to-sky-200/70 blur-3xl"
+          className="pointer-events-none absolute -top-24 -right-24 h-56 w-56 rounded-full bg-gradient-to-br from-indigo-200/75 via-violet-200/70 to-rose-200/70 blur-3xl"
         />
 
         <div className="relative flex items-start justify-between gap-4 border-b border-slate-200/80 pb-4">
           <div>
-            <span className="inline-block rounded-full bg-teal-100 px-3 py-0.5 text-xs font-bold tracking-wider text-teal-800 uppercase">
+            <span className="inline-block rounded-full bg-indigo-100 px-3 py-0.5 text-xs font-bold tracking-wider text-indigo-800 uppercase">
               Quick Online Booking
             </span>
             <h1

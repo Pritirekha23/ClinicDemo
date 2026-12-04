@@ -115,7 +115,7 @@ export default function ContactSection() {
                         placeholder="Jane Doe"
                         value={contactData.name}
                         onChange={(e) => setContactData({ ...contactData, name: e.target.value })}
-                        className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                        className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none"
                       />
                       {errors.name && <p className="mt-1 text-xs font-medium text-rose-600">{errors.name}</p>}
                     </div>
@@ -131,7 +131,7 @@ export default function ContactSection() {
                         placeholder="+1 555-019-2834 or email"
                         value={contactData.contact}
                         onChange={(e) => setContactData({ ...contactData, contact: e.target.value })}
-                        className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                        className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none"
                       />
                       {errors.contact && (
                         <p className="mt-1 text-xs font-medium text-rose-600">{errors.contact}</p>
@@ -147,7 +147,7 @@ export default function ContactSection() {
                       id="contact-topic"
                       value={contactData.topic}
                       onChange={(e) => setContactData({ ...contactData, topic: e.target.value })}
-                      className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-900 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                      className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none"
                     >
                       <option value="General Enquiry">General Enquiry</option>
                       <option value="Treatment Cost & Insurance">Treatment Cost &amp; Insurance</option>
@@ -167,7 +167,7 @@ export default function ContactSection() {
                       placeholder="How can our dental care team help you?"
                       value={contactData.message}
                       onChange={(e) => setContactData({ ...contactData, message: e.target.value })}
-                      className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
+                      className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 focus:outline-none"
                     />
                     {errors.message && (
                       <p className="mt-1 text-xs font-medium text-rose-600">{errors.message}</p>
@@ -177,7 +177,7 @@ export default function ContactSection() {
                   <div className="flex flex-col gap-3 pt-1 sm:flex-row">
                     <button
                       type="submit"
-                      className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-slate-900 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-teal-800"
+                      className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-indigo-700 to-violet-600 px-6 py-3.5 text-sm font-bold text-white transition hover:brightness-110"
                     >
                       <Send className="h-4 w-4" aria-hidden="true" />
                       Send Message
@@ -205,7 +205,7 @@ export default function ContactSection() {
               {/* Contact Info Cards */}
               <div className="grid gap-4 sm:grid-cols-2">
                 <div className="rounded-2xl border border-white/90 bg-white/85 p-5 shadow-xs backdrop-blur-xl">
-                  <div className="flex items-center gap-2 text-xs font-bold tracking-wide text-teal-700 uppercase">
+                  <div className="flex items-center gap-2 text-xs font-bold tracking-wide text-indigo-700 uppercase">
                     <MapPin className="h-4 w-4" aria-hidden="true" />
                     <span>Clinic Location</span>
                   </div>
@@ -216,7 +216,7 @@ export default function ContactSection() {
                     href={CLINIC_INFO.address.googleMapsDirectionsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-teal-700 hover:text-teal-900"
+                    className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-indigo-700 hover:text-indigo-900"
                   >
                     <span>Get Directions</span>
                     <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
@@ -224,7 +224,7 @@ export default function ContactSection() {
                 </div>
 
                 <div className="rounded-2xl border border-white/90 bg-white/85 p-5 shadow-xs backdrop-blur-xl">
-                  <div className="flex items-center gap-2 text-xs font-bold tracking-wide text-teal-700 uppercase">
+                  <div className="flex items-center gap-2 text-xs font-bold tracking-wide text-indigo-700 uppercase">
                     <Clock className="h-4 w-4" aria-hidden="true" />
                     <span>Opening Hours &amp; Direct Line</span>
                   </div>
@@ -237,12 +237,12 @@ export default function ContactSection() {
                     ))}
                   </ul>
                   <div className="mt-3 flex flex-col gap-1 border-t border-slate-100 pt-2.5 text-xs">
-                    <a href={CLINIC_INFO.phoneHref} className="inline-flex items-center gap-1.5 font-bold text-slate-900 hover:text-teal-700">
-                      <Phone className="h-3.5 w-3.5 text-teal-600" aria-hidden="true" />
+                    <a href={CLINIC_INFO.phoneHref} className="inline-flex items-center gap-1.5 font-bold text-slate-900 hover:text-indigo-700">
+                      <Phone className="h-3.5 w-3.5 text-indigo-600" aria-hidden="true" />
                       {CLINIC_INFO.phoneDisplay}
                     </a>
-                    <a href={`mailto:${CLINIC_INFO.email}`} className="inline-flex items-center gap-1.5 font-medium text-slate-600 hover:text-teal-700">
-                      <Mail className="h-3.5 w-3.5 text-teal-600" aria-hidden="true" />
+                    <a href={`mailto:${CLINIC_INFO.email}`} className="inline-flex items-center gap-1.5 font-medium text-slate-600 hover:text-indigo-700">
+                      <Mail className="h-3.5 w-3.5 text-indigo-600" aria-hidden="true" />
                       {CLINIC_INFO.email}
                     </a>
                   </div>

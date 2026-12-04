@@ -24,25 +24,25 @@
   }
 }
 
-/* Smooth entry animation for native <dialog> top-layer modals */
+/* Smooth slow-motion entry animation for native <dialog> top-layer modals */
 dialog[open] {
   opacity: 1;
   transform: translateY(0) scale(1);
   transition:
-    opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-    display 0.28s allow-discrete,
-    overlay 0.28s allow-discrete;
+    opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    display 0.45s allow-discrete,
+    overlay 0.45s allow-discrete;
 }
 
 @starting-style {
   dialog[open] {
     opacity: 0;
-    transform: translateY(14px) scale(0.97);
+    transform: translateY(18px) scale(0.96);
   }
 }
 
-/* Smooth animated gradient text utility */
+/* Slow, graceful animated gradient text utility */
 @keyframes shimmerFlow {
   0% {
     background-position: 0% 50%;
@@ -58,11 +58,11 @@ dialog[open] {
 .animate-gradient-text {
   background-size: 220% 220%;
   @media (prefers-reduced-motion: no-preference) {
-    animation: shimmerFlow 8s ease-in-out infinite;
+    animation: shimmerFlow 15s ease-in-out infinite;
   }
 }
 
-/* Gentle floating animation for decorative cards when motion is enabled */
+/* Extra-slow floating animation for decorative cards when motion is enabled */
 @keyframes floatSlow {
   0%,
   100% {
@@ -75,7 +75,7 @@ dialog[open] {
 
 .animate-float-slow {
   @media (prefers-reduced-motion: no-preference) {
-    animation: floatSlow 6s ease-in-out infinite;
+    animation: floatSlow 11s ease-in-out infinite;
   }
 }
 

@@ -7,8 +7,8 @@ const EASE_CLINICAL = [0.22, 1, 0.36, 1];
 /**
  * AnimatedHeading
  * ---------------
- * Reveals heading words cleanly from masked lines and applies a subtle
- * scroll-linked parallax drift so text and background feel choreographed together.
+ * Reveals heading words cleanly in slow motion from masked lines and applies a
+ * gentle scroll-linked parallax drift synchronized with the living background.
  */
 export function AnimatedHeading({
   as: Tag = 'h2',
@@ -25,7 +25,7 @@ export function AnimatedHeading({
     target: ref,
     offset: ['start end', 'end start'],
   });
-  const parallaxY = useTransform(scrollYProgress, [0, 1], [14, -14]);
+  const parallaxY = useTransform(scrollYProgress, [0, 1], [16, -16]);
 
   const text = typeof children === 'string' ? children : '';
   const words = text ? text.split(' ') : [];
@@ -35,9 +35,9 @@ export function AnimatedHeading({
       <motion.div
         ref={ref}
         style={isMotionPaused ? undefined : { y: parallaxY }}
-        initial={isMotionPaused ? false : { opacity: 0, y: 24 }}
+        initial={isMotionPaused ? false : { opacity: 0, y: 26 }}
         animate={isInView || isMotionPaused ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.7, delay, ease: EASE_CLINICAL }}
+        transition={{ duration: 1.1, delay, ease: EASE_CLINICAL }}
       >
         <Tag className={className}>{children}</Tag>
       </motion.div>
@@ -55,14 +55,14 @@ export function AnimatedHeading({
               <motion.span
                 className={`inline-block ${
                   isHighlighted
-                    ? 'bg-gradient-to-r from-teal-700 via-cyan-600 to-emerald-600 bg-clip-text text-transparent animate-gradient-text'
+                    ? 'bg-gradient-to-r from-indigo-700 via-violet-600 to-rose-500 bg-clip-text text-transparent animate-gradient-text'
                     : ''
                 }`}
-                initial={isMotionPaused ? false : { y: '105%', opacity: 0 }}
+                initial={isMotionPaused ? false : { y: '108%', opacity: 0 }}
                 animate={isInView || isMotionPaused ? { y: '0%', opacity: 1 } : {}}
                 transition={{
-                  duration: 0.65,
-                  delay: delay + index * 0.055,
+                  duration: 1.15,
+                  delay: delay + index * 0.09,
                   ease: EASE_CLINICAL,
                 }}
               >
@@ -80,7 +80,7 @@ export function AnimatedHeading({
 /**
  * RevealBlock
  * -----------
- * Smooth GPU-composited reveal container for paragraphs, cards, and UI blocks.
+ * Slow-motion GPU-composited reveal container for paragraphs, cards, and UI blocks.
  */
 export function RevealBlock({
   children,
@@ -92,11 +92,11 @@ export function RevealBlock({
 
   const initialOffset =
     direction === 'up'
-      ? { y: 28, x: 0 }
+      ? { y: 30, x: 0 }
       : direction === 'left'
-        ? { x: 28, y: 0 }
+        ? { x: 30, y: 0 }
         : direction === 'right'
-          ? { x: -28, y: 0 }
+          ? { x: -30, y: 0 }
           : { x: 0, y: 0 };
 
   return (
@@ -105,7 +105,7 @@ export function RevealBlock({
       initial={isMotionPaused ? false : { opacity: 0, ...initialOffset }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
       viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.65, delay, ease: EASE_CLINICAL }}
+      transition={{ duration: 1.05, delay, ease: EASE_CLINICAL }}
     >
       {children}
     </motion.div>
@@ -128,8 +128,8 @@ export function SectionHeader({
   return (
     <div className={centered ? 'mx-auto max-w-2xl text-center' : 'max-w-2xl'}>
       <RevealBlock>
-        <span className="inline-flex items-center gap-2 rounded-full border border-teal-200/80 bg-white/75 px-3.5 py-1 text-xs font-semibold tracking-wider text-teal-800 uppercase shadow-xs backdrop-blur-md">
-          <span className="h-1.5 w-1.5 rounded-full bg-teal-500" aria-hidden="true" />
+        <span className="inline-flex items-center gap-2 rounded-full border border-indigo-200/80 bg-white/75 px-3.5 py-1 text-xs font-semibold tracking-wider text-indigo-800 uppercase shadow-xs backdrop-blur-md">
+          <span className="h-1.5 w-1.5 rounded-full bg-violet-500" aria-hidden="true" />
           {eyebrow}
         </span>
       </RevealBlock>
@@ -145,7 +145,7 @@ export function SectionHeader({
       {headingId && <span id={headingId} className="sr-only">{title}</span>}
 
       {description && (
-        <RevealBlock delay={0.14}>
+        <RevealBlock delay={0.18}>
           <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
             {description}
           </p>
@@ -158,7 +158,7 @@ export function SectionHeader({
 /**
  * CountUpStat
  * -----------
- * Counts smoothly from 0 to `target` when scrolled into view.
+ * Counts smoothly in slow motion from 0 to `target` when scrolled into view.
  */
 export function CountUpStat({ value, suffix = '', decimals = 0, label }) {
   const ref = useRef(null);
@@ -173,7 +173,7 @@ export function CountUpStat({ value, suffix = '', decimals = 0, label }) {
     }
     if (!isInView) return;
 
-    const duration = 1200;
+    const duration = 2000;
     const startTime = performance.now();
     let frameId;
 
@@ -198,11 +198,11 @@ export function CountUpStat({ value, suffix = '', decimals = 0, label }) {
   return (
     <div
       ref={ref}
-      className="rounded-2xl border border-white/80 bg-white/75 p-5 shadow-sm backdrop-blur-md transition-transform duration-300 hover:-translate-y-1"
+      className="rounded-2xl border border-white/85 bg-white/75 p-5 shadow-sm backdrop-blur-md transition-transform duration-500 hover:-translate-y-1"
     >
-      <div className="font-[family-name:var(--font-display)] text-3xl font-bold text-teal-800 sm:text-4xl">
+      <div className="font-[family-name:var(--font-display)] text-3xl font-bold text-indigo-800 sm:text-4xl">
         {formatted}
-        <span className="text-teal-600">{suffix}</span>
+        <span className="text-violet-600">{suffix}</span>
       </div>
       <p className="mt-1.5 text-sm font-medium text-slate-600">{label}</p>
     </div>

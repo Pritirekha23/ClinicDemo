@@ -28,7 +28,7 @@ export default function BookingSection({ preselectedTreatment, preselectedDoctor
       className="relative py-20 sm:py-28"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="overflow-hidden rounded-[2.5rem] border border-white/90 bg-white/80 p-6 shadow-2xl shadow-teal-950/5 backdrop-blur-2xl sm:p-10 lg:p-14">
+        <div className="overflow-hidden rounded-[2.5rem] border border-white/90 bg-white/80 p-6 shadow-2xl shadow-indigo-950/5 backdrop-blur-2xl sm:p-10 lg:p-14">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
             {/* Left Info Column */}
             <div className="lg:col-span-5">
@@ -46,8 +46,8 @@ export default function BookingSection({ preselectedTreatment, preselectedDoctor
                   const Icon = item.icon;
                   return (
                     <RevealBlock key={item.title} delay={0.1 * (idx + 1)}>
-                      <div className="flex items-start gap-3.5 rounded-2xl border border-teal-100 bg-teal-50/55 p-4">
-                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-teal-700 text-white">
+                      <div className="flex items-start gap-3.5 rounded-2xl border border-indigo-100 bg-indigo-50/55 p-4">
+                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-700 to-violet-600 text-white">
                           <Icon className="h-5 w-5" aria-hidden="true" />
                         </span>
                         <div>

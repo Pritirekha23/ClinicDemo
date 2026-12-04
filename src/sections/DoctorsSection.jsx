@@ -21,7 +21,7 @@ export default function DoctorsSection({ onBookDoctor }) {
         <div className="mt-14 grid gap-8 lg:grid-cols-3">
           {DOCTORS.map((doc, idx) => (
             <RevealBlock key={doc.id} delay={idx * 0.12}>
-              <article className="group flex h-full flex-col overflow-hidden rounded-[2rem] border border-white/90 bg-white/80 shadow-sm backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-200 hover:shadow-xl">
+              <article className="group flex h-full flex-col overflow-hidden rounded-[2rem] border border-white/90 bg-white/80 shadow-sm backdrop-blur-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-indigo-200 hover:shadow-xl">
                 {/* Portrait */}
                 <div className="relative overflow-hidden bg-slate-100">
                   <img
@@ -30,7 +30,7 @@ export default function DoctorsSection({ onBookDoctor }) {
                     width={600}
                     height={800}
                     loading="lazy"
-                    className="aspect-[4/4.3] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                    className="aspect-[4/4.3] w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
                   />
                   <div className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-slate-950/75 px-3 py-1 text-xs font-semibold text-white backdrop-blur-md">
                     <Award className="h-3.5 w-3.5 text-amber-300" aria-hidden="true" />
@@ -44,15 +44,15 @@ export default function DoctorsSection({ onBookDoctor }) {
                     <h3 className="font-[family-name:var(--font-display)] text-xl font-semibold text-slate-900">
                       {doc.name}
                     </h3>
-                    <p className="mt-0.5 text-sm font-bold text-teal-700">{doc.role}</p>
+                    <p className="mt-0.5 text-sm font-bold text-indigo-700">{doc.role}</p>
 
                     <div className="mt-3 space-y-1.5 text-xs text-slate-600">
                       <p className="flex items-center gap-1.5">
-                        <GraduationCap className="h-4 w-4 shrink-0 text-teal-600" aria-hidden="true" />
+                        <GraduationCap className="h-4 w-4 shrink-0 text-violet-600" aria-hidden="true" />
                         <span>{doc.education}</span>
                       </p>
                       <p className="flex items-center gap-1.5">
-                        <Globe2 className="h-4 w-4 shrink-0 text-teal-600" aria-hidden="true" />
+                        <Globe2 className="h-4 w-4 shrink-0 text-violet-600" aria-hidden="true" />
                         <span>Speaks: {doc.languages.join(', ')}</span>
                       </p>
                     </div>
@@ -63,7 +63,7 @@ export default function DoctorsSection({ onBookDoctor }) {
                       {doc.specialties.map((spec) => (
                         <span
                           key={spec}
-                          className="rounded-full border border-teal-200/80 bg-teal-50/80 px-2.5 py-1 text-[11px] font-semibold text-teal-800"
+                          className="rounded-full border border-indigo-200/80 bg-indigo-50/80 px-2.5 py-1 text-[11px] font-semibold text-indigo-800"
                         >
                           {spec}
                         </span>
@@ -74,7 +74,7 @@ export default function DoctorsSection({ onBookDoctor }) {
                   <button
                     type="button"
                     onClick={() => onBookDoctor(doc.name)}
-                    className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full border border-teal-700 bg-teal-700 px-4 py-3 text-xs font-bold text-white transition hover:bg-teal-800"
+                    className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-indigo-700 to-violet-600 px-4 py-3 text-xs font-bold text-white transition duration-300 hover:brightness-110"
                   >
                     <CalendarPlus className="h-4 w-4" aria-hidden="true" />
                     <span>Book with {doc.name.split(',')[0]}</span>
